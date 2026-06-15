@@ -1,147 +1,164 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=cylinder&color=0:050f02,50:18A900,100:050f02&height=200&section=header&text=Hasibur%20Rahman&fontSize=54&fontColor=ffffff&fontAlignY=45&desc=⟨%20Full%20Stack%20Software%20Engineer%20⟩&descAlignY=68&descSize=18&animation=scaleIn" width="100%"/>
-
-</div>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a1f00,30:18A900,70:A4C62F,100:0a1f00&height=250&section=header&text=Hasibur%20Rahman&fontSize=60&fontColor=ffffff&fontAlignY=40&desc=Full%20Stack%20Software%20Engineer&descAlignY=62&descSize=20&animation=fadeIn&stroke=18A900&strokeWidth=2" width="100%"/>
 
 <br/>
 
-<div align="center">
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=700&size=19&pause=900&color=18A900&center=true&vCenter=true&width=680&lines=⚡+MERN+Stack+%7C+Next.js+%7C+TypeScript;🔧+Building+Scalable+Production+Systems;🗄️+MongoDB+·+PostgreSQL+·+Supabase;🚀+30%2B+Projects+Shipped+to+Production;💼+Open+to+Remote+%26+Freelance+Work)](https://git.io/typing-svg)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Source+Code+Pro&weight=700&size=18&pause=800&color=18A900&center=true&vCenter=true&width=680&lines=→+Building+production-ready+full-stack+apps;→+MERN+%7C+Next.js+%7C+TypeScript+%7C+PostgreSQL;→+30%2B+projects+shipped+to+production+🚀;→+Currently+@+360d+soul+ltd+%7C+Mirpur%2C+Dhaka+🇧🇩;→+Open+to+Freelance+%26+Remote+Opportunities)](https://git.io/typing-svg)
+<br/>
+
+![Profile Views](https://komarev.com/ghpvc/?username=Hasibur14-hasib&color=18A900&style=flat-square&label=Profile+Views)
+
 
 </div>
 
 ---
 
-<table width="100%">
-<tr>
-<td width="55%" valign="top">
+## ◈ Who Am I?
 
-### `$ whoami`
+<img align="right" width="300" src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif"/>
 
-```yaml
-name      : Hasibur Rahman
-role      : Full Stack Developer
-company   : 360d soul ltd
-location  : Mirpur, Dhaka, BD 🇧🇩
-github    : github.com/Hasibur14-hasib
-email     : hasib141415@gmail.com
+<br/>
 
-focus:
-  - Scalable MERN Stack Applications
-  - System Design & Architecture
-  - REST APIs & Database Optimization
+> 🧑‍💻 **Full Stack Developer** from **Mirpur, Dhaka 🇧🇩**
+>
+> 🏢 Currently building at **360d soul ltd**
+>
+> 🚀 Shipped **30+ production-ready** full-stack applications
+>
+> 📐 Deep into **System Design & Scalable Architecture**
+>
+> 🗄️ Fluent in **SQL & NoSQL** — PostgreSQL, MongoDB, Supabase
+>
+> ☁️ Deploying on **VPS · cPanel · Vercel · Netlify**
+>
+> ⚡ *"Great software is 20% code, 80% architecture."*
 
-status    : ✅ Available for opportunities
-```
-
-</td>
-<td width="45%" valign="top" align="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/229223263-cf2e4b07-2615-4f87-9c38-e37600f8381a.gif" width="260"/>
-
-</td>
-</tr>
-</table>
+<br clear="right"/>
 
 ---
 
-### 🖥️ Terminal — Skills
-
-```bash
-$ hasibur --list-skills
-
-[FRONTEND]   React · Next.js · TypeScript · TailwindCSS · Redux · HTML5 · CSS3
-[BACKEND]    Node.js · Express.js · REST APIs · Python · Java
-[DATABASE]   MongoDB · PostgreSQL · Supabase · Firebase · Mongoose
-[DEVOPS]     VPS · cPanel · Vercel · Netlify · Git · GitHub
-[DESIGN]     Figma · Adobe Illustrator · Photoshop
-[LEARNING]   System Design · Scalable Architecture
-
-$ echo "30+ projects shipped 🚀"
-30+ projects shipped 🚀
-```
-
----
-
-### 🔗 Connect
+## ◈ Stack at a Glance
 
 <div align="center">
 
-<a href="https://hasibur14-portfolio.netlify.app"><img src="https://img.shields.io/badge/◈ PORTFOLIO-050f02?style=for-the-badge&logo=vercel&logoColor=18A900"/></a>
-<a href="https://www.linkedin.com/in/hasibur-web"><img src="https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/></a>
-<a href="https://dev.to/hasibur_rahmanhasib"><img src="https://img.shields.io/badge/DEV.TO-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white"/></a>
-<a href="https://www.facebook.com/hasibur.rahmanhasib.1690"><img src="https://img.shields.io/badge/FACEBOOK-1877F2?style=for-the-badge&logo=facebook&logoColor=white"/></a>
-<a href="mailto:hasib141415@gmail.com"><img src="https://img.shields.io/badge/GMAIL-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/></a>
-<a href="https://www.buymeacoffee.com/hasib14"><img src="https://img.shields.io/badge/BUY ME A COFFEE-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a>
+<table>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=react" width="48"/><br/><sub>React</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=nextjs" width="48"/><br/><sub>Next.js</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=ts" width="48"/><br/><sub>TypeScript</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=tailwind" width="48"/><br/><sub>Tailwind</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=redux" width="48"/><br/><sub>Redux</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=nodejs" width="48"/><br/><sub>Node.js</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=express" width="48"/><br/><sub>Express</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=python" width="48"/><br/><sub>Python</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=java" width="48"/><br/><sub>Java</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=postman" width="48"/><br/><sub>REST API</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=mongodb" width="48"/><br/><sub>MongoDB</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=postgres" width="48"/><br/><sub>PostgreSQL</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=supabase" width="48"/><br/><sub>Supabase</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=firebase" width="48"/><br/><sub>Firebase</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=figma" width="48"/><br/><sub>Figma</sub>
+    </td>
+  </tr>
+  <tr>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=git" width="48"/><br/><sub>Git</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=github" width="48"/><br/><sub>GitHub</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=vercel" width="48"/><br/><sub>Vercel</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=netlify" width="48"/><br/><sub>Netlify</sub>
+    </td>
+    <td align="center" width="120">
+      <img src="https://skillicons.dev/icons?i=ps" width="48"/><br/><sub>Photoshop</sub>
+    </td>
+  </tr>
+</table>
+
+</div>
+
+---
+
+## ◈ Connect With Me
+
+<div align="center">
+
+[![Portfolio](https://img.shields.io/badge/🌐_Portfolio-0a1f00?style=for-the-badge&logoColor=18A900)](https://hasibur14-portfolio.netlify.app)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/hasibur-web)
+[![Dev.to](https://img.shields.io/badge/Dev.to-0A0A0A?style=for-the-badge&logo=devdotto&logoColor=white)](https://dev.to/hasibur_rahmanhasib)
+[![Facebook](https://img.shields.io/badge/Facebook-1877F2?style=for-the-badge&logo=facebook&logoColor=white)](https://www.facebook.com/hasibur.rahmanhasib.1690)
+[![Gmail](https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:hasib141415@gmail.com)
+[![Coffee](https://img.shields.io/badge/Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/hasib14)
+
+</div>
+
+---
+
+## ◈ GitHub Trophies
+
+<div align="center">
+
+[![Trophies](https://github-profile-trophy.vercel.app/?username=Hasibur14-hasib&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
+
+</div>
+
+---
+
+## ◈ GitHub Analytics
+
+<div align="center">
+
+<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Hasibur14-hasib&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050f02&title_color=18a900&icon_color=A4C62F&text_color=c9d1d9&ring_color=18a900&theme=chartreuse-dark" height="178"/>
+<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Hasibur14-hasib&layout=compact&hide_border=true&bg_color=050f02&title_color=18a900&text_color=c9d1d9&theme=chartreuse-dark" height="178"/>
 
 <br/><br/>
 
-![Profile Views](https://komarev.com/ghpvc/?username=Hasibur14-hasib&color=18A900&style=flat-square&label=👁️+Profile+Views)
-&nbsp;&nbsp;
-![Followers](https://img.shields.io/github/followers/Hasibur14-hasib?label=★+Followers&style=flat-square&color=18A900)
+<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hasibur14-hasib&hide_border=true&background=050f02&ring=18a900&fire=A4C62F&currStreakLabel=A4C62F&sideLabels=18a900&sideNums=ffffff&currStreakNum=ffffff&dates=666666&stroke=18a900" width="700"/>
 
 </div>
 
 ---
 
-### ⚙️ Tech Badges
-
-<div align="center">
-
-![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Next.js](https://img.shields.io/badge/-Next.js-000?style=flat-square&logo=next.js)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwind-css&logoColor=white)
-![Redux](https://img.shields.io/badge/-Redux-764ABC?style=flat-square&logo=redux&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![HTML5](https://img.shields.io/badge/-HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/-CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000?style=flat-square&logo=express)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3ECF8E?style=flat-square&logo=supabase&logoColor=white)
-![Firebase](https://img.shields.io/badge/-Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-![Vercel](https://img.shields.io/badge/-Vercel-000?style=flat-square&logo=vercel)
-![Netlify](https://img.shields.io/badge/-Netlify-00C7B7?style=flat-square&logo=netlify&logoColor=white)
-![Figma](https://img.shields.io/badge/-Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-
-</div>
-
----
-
-### 🏆 GitHub Trophies
-
-<div align="center">
-
-[![trophy](https://github-profile-trophy.vercel.app/?username=Hasibur14-hasib&theme=matrix&no-frame=true&no-bg=true&margin-w=6&column=7)](https://github.com/ryo-ma/github-profile-trophy)
-
-</div>
-
----
-
-### 📊 GitHub Stats
-
-<div align="center">
-
-<img src="https://github-readme-stats-sigma-five.vercel.app/api?username=Hasibur14-hasib&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&bg_color=050f02&title_color=18a900&icon_color=A4C62F&text_color=c9d1d9&ring_color=18a900&theme=chartreuse-dark" height="175"/>
-<img src="https://github-readme-stats-sigma-five.vercel.app/api/top-langs/?username=Hasibur14-hasib&layout=compact&hide_border=true&bg_color=050f02&title_color=18a900&text_color=c9d1d9&theme=chartreuse-dark" height="175"/>
-
-</div>
-
-<div align="center">
-
-<img src="https://github-readme-streak-stats.herokuapp.com/?user=Hasibur14-hasib&hide_border=true&background=050f02&ring=18a900&fire=A4C62F&currStreakLabel=A4C62F&sideLabels=18a900&sideNums=ffffff&currStreakNum=ffffff&dates=666666&stroke=18a900" width="680"/>
-
-</div>
-
----
-
-### 📈 Contribution Graph
+## ◈ Contribution Graph
 
 <div align="center">
 
@@ -151,32 +168,56 @@ $ echo "30+ projects shipped 🚀"
 
 ---
 
-### 🐍 Contribution Snake
+## ◈ Contribution Snake
 
 <div align="center">
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Hasibur14-hasib/Hasibur14-hasib/output/github-snake-dark.svg"/>
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Hasibur14-hasib/Hasibur14-hasib/output/github-snake.svg"/>
-  <img alt="github-snake" src="https://raw.githubusercontent.com/Hasibur14-hasib/Hasibur14-hasib/output/github-snake-dark.svg"/>
+  <img alt="contribution snake" src="https://raw.githubusercontent.com/Hasibur14-hasib/Hasibur14-hasib/output/github-snake-dark.svg"/>
 </picture>
 
 </div>
 
 ---
 
-### 💼 Services
+## ◈ What I Deliver
 
 <div align="center">
 
-| ` ` | Area | What I Build |
+| | Expertise | Details |
 |:---:|:---|:---|
-| 🖥️ | **Frontend** | Pixel-perfect UIs with React, Next.js, TypeScript & TailwindCSS |
-| ⚙️ | **Backend** | Robust APIs with Node.js, Express.js & Python |
-| 🗄️ | **Database** | Optimised schemas with MongoDB, PostgreSQL & Supabase |
-| 🚀 | **Deployment** | Production deployments on VPS, cPanel, Vercel & Netlify |
-| 🎨 | **Design** | Clean, accessible interfaces via Figma & Adobe Suite |
-| 🏗️ | **Architecture** | Scalable, maintainable system design from scratch |
+| 🖥️ | **Frontend Engineering** | React · Next.js · TypeScript · TailwindCSS · Redux |
+| ⚙️ | **Backend Engineering** | Node.js · Express.js · Python · REST APIs |
+| 🗄️ | **Data & Cloud** | MongoDB · PostgreSQL · Supabase · Firebase |
+| 🚀 | **DevOps & Hosting** | VPS · cPanel · Vercel · Netlify · Git & GitHub |
+| 🎨 | **UI/UX Design** | Figma · Adobe Illustrator · Photoshop |
+| 🏗️ | **System Architecture** | Scalable Design · Clean Code · Performance Tuning |
+
+</div>
+
+---
+
+## ◈ Dev Quote
+
+<div align="center">
+
+![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=vue)
+
+</div>
+
+---
+
+## ◈ Support My Work
+
+<div align="center">
+
+> *Fuel the code — buy me a coffee and keep the builds going!* ☕
+
+<br/>
+
+[![Buy Me A Coffee](https://img.shields.io/badge/☕_Buy_Me_A_Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black)](https://www.buymeacoffee.com/hasib14)
 
 </div>
 
@@ -184,22 +225,10 @@ $ echo "30+ projects shipped 🚀"
 
 <div align="center">
 
-### 💬 Quote of the Day
-
-![Quote](https://quotes-github-readme.vercel.app/api?type=horizontal&theme=dark)
+**— Thanks for stopping by. Let's build something remarkable together —**
 
 <br/>
 
-```
-╔══════════════════════════════════════════════════════╗
-║   Thanks for visiting — let's build something great  ║
-╚══════════════════════════════════════════════════════╝
-```
-
-<a href="https://www.buymeacoffee.com/hasib14"><img src="https://img.shields.io/badge/☕ Buy Me A Coffee-FFDD00?style=for-the-badge&logo=buy-me-a-coffee&logoColor=black"/></a>
-
-<br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050f02,50:18A900,100:050f02&height=120&section=footer&text=&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0a1f00,30:18A900,70:A4C62F,100:0a1f00&height=140&section=footer&text=Let's+Build+Together&fontSize=24&fontColor=ffffff&fontAlignY=55&animation=fadeIn" width="100%"/>
 
 </div>
